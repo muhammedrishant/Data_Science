@@ -1,6 +1,6 @@
 # Data Science Projects
 
-This repository contains my Data Science learning journey and practical projects.
+This repository contains files in my Data Science learning journey.
 
 ## Topics
 - Python
