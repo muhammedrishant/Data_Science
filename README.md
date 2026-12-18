@@ -1,4 +1,4 @@
-# Data Science Projects
+# Data Science
 
 This repository contains files in my Data Science learning journey.
 
